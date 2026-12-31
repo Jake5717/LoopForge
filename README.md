@@ -1,5 +1,5 @@
 # LoopForge
-
+> **Historical project.** This is a sanitized copy of a pipeline I no longer run. It is not maintained.
 **AI agents that improve other AI agents — automatically, every week.**
 
 LoopForge is a self-improving Kaizen pipeline where multiple AI models research, review, debate, and implement improvements to your automation scripts and cron jobs. No single model grades its own homework — every step uses a different model from a different provider for genuine independence.
